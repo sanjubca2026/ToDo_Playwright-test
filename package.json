@@ -1,0 +1,22 @@
+{
+  "name": "todo_playwright-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sanjubca2026/ToDo_Playwright-test.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sanjubca2026/ToDo_Playwright-test/issues"
+  },
+  "homepage": "https://github.com/sanjubca2026/ToDo_Playwright-test#readme",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1"
+  }
+}
